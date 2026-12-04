@@ -16,20 +16,10 @@ cut -d' ' -f1 data/access.log | sort | uniq -c | sort -rn | head -5
 
 ![Просмотр журнала и выделение IP](screenshots/screenshot-01.png)
 
-Просмотр журнала и выделение IP.
-
 ![Продолжение списка IP после сортировки](screenshots/screenshot-02.png)
-
-Продолжение списка IP после сортировки.
 
 ![Число запросов от каждого IP](screenshots/screenshot-03.png)
 
-Число запросов от каждого IP.
-
 ![Топ пяти адресов](screenshots/screenshot-04.png)
 
-Топ пяти адресов.
-
 ![Запросы лидирующего адреса к обычным страницам](screenshots/screenshot-05.png)
-
-Запросы лидирующего адреса к обычным страницам.
