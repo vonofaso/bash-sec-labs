@@ -53,11 +53,6 @@ bash lab2/task06-report/report.sh data/auth.log
 Nov 19 15:12:03 server sshd[4412]: Accepted password for admin from 198.51.100.23 port 51505 ssh2
 ```
 
-
 ![Вывод report.sh с аргументом data/auth.log](screenshots/screenshot-14.png)
 
-Вывод report.sh с аргументом data/auth.log.
-
 ![Код скрипта в редакторе](screenshots/screenshot-15.png)
-
-Код скрипта в редакторе.

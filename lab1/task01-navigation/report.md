@@ -13,8 +13,4 @@ DB_PASSWORD=supersecret123
 
 ![Переходы между каталогами и чтение .env](screenshots/screenshot-02.png)
 
-Переходы между каталогами и чтение .env.
-
 ![Список app/config с правами после chmod](screenshots/screenshot-01.png)
-
-Список app/config с правами после chmod.

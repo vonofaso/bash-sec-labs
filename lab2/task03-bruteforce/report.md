@@ -23,20 +23,10 @@ grep "Accepted password" data/auth.log | grep "203.0.113.7"
 
 ![Подсчёт неудачных входов и рейтинг адресов](screenshots/screenshot-08.png)
 
-Подсчёт неудачных входов и рейтинг адресов.
-
 ![Последние неудачные попытки с 203.0.113.7](screenshots/screenshot-09.png)
-
-Последние неудачные попытки с 203.0.113.7.
 
 ![Отсутствие Accepted password для 203.0.113.7](screenshots/screenshot-10.png)
 
-Отсутствие Accepted password для 203.0.113.7.
-
 ![Повторная проверка числа попыток](screenshots/screenshot-18.png)
 
-Повторная проверка числа попыток.
-
 ![Первая и последняя попытки с 203.0.113.7](screenshots/screenshot-19.png)
-
-Первая и последняя попытки с 203.0.113.7.

@@ -16,5 +16,3 @@
 Первый запуск `./hello.sh` завершился `permission denied`. После `chmod +x hello.sh` скрипт вывел `привет`.
 
 ![Изменение прав .env и запуск hello.sh](screenshots/screenshot-01.png)
-
-Изменение прав .env и запуск hello.sh.

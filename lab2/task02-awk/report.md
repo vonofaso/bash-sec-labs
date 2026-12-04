@@ -12,8 +12,4 @@ awk '$9 == 404 {print $1}' data/access.log | sort | uniq -c | sort -rn
 
 ![Выделение колонок и фильтрация по коду 404](screenshots/screenshot-06.png)
 
-Выделение колонок и фильтрация по коду 404.
-
 ![Подсчёт IP среди ответов 404](screenshots/screenshot-07.png)
-
-Подсчёт IP среди ответов 404.

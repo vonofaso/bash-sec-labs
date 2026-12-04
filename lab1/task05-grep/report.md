@@ -21,5 +21,3 @@ grep "Failed password" data/auth.log |
 ```
 
 ![Подсчёт входов и поиск попыток с именем root](screenshots/screenshot-04.png)
-
-Подсчёт входов и поиск попыток с именем root.
